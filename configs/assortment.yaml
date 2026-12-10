@@ -1,0 +1,27 @@
+# Assortment-OT Configuration
+seed: 7
+
+sinkhorn:
+  reg: 0.08                 # Entropic regularization epsilon
+  tau: 0.65                 # KL marginal weight for unbalanced OT (null = balanced)
+  max_iter: 600
+  tol: 1.0e-9
+
+shelf:
+  max_facings: 12           # Launch dark-store facing budget
+  max_perishable_lines: 8   # Cold-chain / chiller line cap
+  default_case_pack: 6      # Default vendor case-pack multiple for Deep-RL-Replenish
+
+cost_weights:
+  embedding: 1.00           # Ground distance in CLIP / SKU embedding space
+  price: 0.25               # Normalized price gap to segment target price
+  perishable: 0.20          # Cold-chain / spoilage risk penalty
+  margin: 0.30              # Unit margin preference (higher margin = lower cost)
+
+mesh:
+  fresh_grade_cutoff_days: 3.0
+  ageing_penalty_multiplier: 1.5
+
+target:
+  # Segment weights in first-seen category order for custom CSV catalogs
+  segment_weights: [0.15, 0.60, 0.25]
