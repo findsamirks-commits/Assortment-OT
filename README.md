@@ -2,14 +2,14 @@
 
 > A new dark store is not a smaller copy of Gurgaon. **Assortment-OT** computes an entropic optimal-transport plan (Sinkhorn) that moves source-city demand onto the new city's customer segments, then cuts that plan to the shelf, facing, and cold-chain limits of the launch.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://assortment-ot.streamlit.app)
-[![Live Demo](https://img.shields.io/badge/demo-live-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://assortment-ot.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://asortment-ot-6eaoapyc3aiucyvjrzadrj.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/demo-live-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://asortment-ot-6eaoapyc3aiucyvjrzadrj.streamlit.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-findsamirks--commits-black?style=flat&logo=github)](https://github.com/findsamirks-commits/Assortment-OT)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-Sinkhorn-013243?logo=numpy&logoColor=white)](https://numpy.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> 🌐 **Live Interactive Streamlit Demo:** [assortment-ot.streamlit.app](https://assortment-ot.streamlit.app)
+> 🌐 **Live Interactive Streamlit Demo:** [asortment-ot-6eaoapyc3aiucyvjrzadrj.streamlit.app](https://asortment-ot-6eaoapyc3aiucyvjrzadrj.streamlit.app/)
 
 ---
 
