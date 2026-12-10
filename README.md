@@ -2,10 +2,24 @@
 
 > A new dark store is not a smaller copy of Gurgaon. **Assortment-OT** computes an entropic optimal-transport plan (Sinkhorn) that moves source-city demand onto the new city's customer segments, then cuts that plan to the shelf, facing, and cold-chain limits of the launch.
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://assortment-ot.streamlit.app)
+[![Live Demo](https://img.shields.io/badge/demo-live-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://assortment-ot.streamlit.app)
+[![GitHub](https://img.shields.io/badge/GitHub-findsamirks--commits-black?style=flat&logo=github)](https://github.com/findsamirks-commits/Assortment-OT)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-Sinkhorn-013243?logo=numpy&logoColor=white)](https://numpy.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Demo-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> 🌐 **Live Interactive Streamlit Demo:** [assortment-ot.streamlit.app](https://assortment-ot.streamlit.app)
+
+---
+
+## 📖 About Assortment-OT
+
+**Assortment-OT** solves the **cold-start dark-store assortment launch** problem for quick-commerce expansion. Instead of cloning a mature hub's historical top-sellers into a demographically different launch city, it formulates SKU-to-segment demand transfer as an **unbalanced entropic Optimal Transport (Sinkhorn)** problem:
+
+* **Uniform Supply Marginal:** Candidate SKUs offer uniform supply so source-city dairy velocity cannot hijack the destination plan.
+* **Composite Retail Ground Cost:** Combines semantic distance in `CLIP-Catalog` embedding space, price alignment, perishable risk penalties (`Fresh-Grade`), and unit-margin preference.
+* **Shelf & Cold-Chain Knapsack:** Cuts the transported mass matrix $P$ down to facing and chiller limits (`max_facings`, `max_perishable_lines`) and emits case-pack rounded `reorder_seed` quantities for `Deep-RL-Replenish`.
 
 ---
 
